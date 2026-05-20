@@ -1,0 +1,27 @@
+/* Hero section with background */
+.hero {
+    min-height: 60vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('your-background.jpg') center/cover;
+}
+
+/* Profile picture styling */
+.pfp {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+}
+
+/* Card hover effect */
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.2s;
+}
+
+/* Full height sections */
+section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
